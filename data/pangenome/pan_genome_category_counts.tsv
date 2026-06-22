@@ -1,0 +1,7 @@
+category	threshold	count
+Core genes	99% <= strains <= 100%	955
+Soft-core genes	95% <= strains < 99%	78
+Shell genes	15% <= strains < 95%	635
+Cloud genes	0% <= strains < 15%	8770
+Total gene families	all categories	10438
+
