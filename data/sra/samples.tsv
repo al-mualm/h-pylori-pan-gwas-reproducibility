@@ -1,3 +1,4 @@
+sample	read1	read2
 iraqi-isolate-1	fastq/iraqi-isolate-1_R1.fastq.gz	fastq/iraqi-isolate-1_R2.fastq.gz
 iraqi-isolate-10	fastq/iraqi-isolate-10_R1.fastq.gz	fastq/iraqi-isolate-10_R2.fastq.gz
 iraqi-isolate-11	fastq/iraqi-isolate-11_R1.fastq.gz	fastq/iraqi-isolate-11_R2.fastq.gz

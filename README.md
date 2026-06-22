@@ -12,7 +12,8 @@ retrieved from public archives.
 
 - `data/metadata_supplement*.tsv`: isolate metadata and anatomical site labels.
 - `data/phenotypes.tsv`: binary corpus phenotype used by Pyseer.
-- `data/sra/`: SRA/SRX accession lists and isolate rename map.
+- `data/sra/`: SRA/SRX accession lists, sample FASTQ mapping, and isolate
+  rename map.
 - `data/pangenome/gene_presence_absence.csv`: Roary gene presence/absence table.
 - `data/pangenome/pan_genome_category_counts.tsv`: pan-genome category counts
   recalculated from the Roary table.
@@ -61,4 +62,3 @@ artifacts, empty intermediate files, and older conflicting q-value tables. In
 particular, the stale `Table2_top15_clusters_with_q.tsv`,
 `gwas_significant_fdr05.tsv`, and `supplementary/pyseer_results_with_q.tsv`
 outputs are not used for the final LMM interpretation.
-
